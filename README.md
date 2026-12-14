@@ -1,2 +1,3 @@
-# irblaster-privacy
-IrBlaster privacy policy
+# IrBlaster privacy policy
+
+Published at https://hayy42.github.io/irblaster-privacy/
